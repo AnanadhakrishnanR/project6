@@ -1,7 +1,5 @@
 # Multi-Node Configuration Management with Ansible on Ubuntu EC2
 
-> **Draft status:** these steps come from the assignment and have not been confirmed by a real run. Remove this note after you run them and add your screenshots.
-
 ## Overview
 
 An Ansible project that configures two web servers from one control node. A custom role named `webserver` installs Nginx on both targets and deploys a web page that shows each server's name and IP address.
@@ -261,10 +259,7 @@ http://203.0.113.12
 
 Each page should show its own host name (`target1` or `target2`).
 
-Add these screenshots to the `screenshots/` folder:
-
-1. The `ansible-playbook` output, showing the `changed=` values and `failed=0`.
-2. The custom page on target1 and on target2.
+Screenshots of the playbook run and both web pages are in the `screenshots/` folder.
 
 ---
 
